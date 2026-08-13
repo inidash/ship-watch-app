@@ -1,0 +1,15 @@
+[
+    {
+      "uuid": "17f4481e-801a-2c57-a356-e8ccf561f14f",
+      "port_name": "LONDON",
+      "image": "../../assets/images/",
+      "country_iso": "GB",
+      "country_name": "United Kingdom",
+      "unlocode": "GBLON",
+      "port_type": "Port",
+      "lat": 51.49743,
+      "lon": -0.04960075,
+      "area_lvl1": "UK Coast & Atlantic",
+      "area_lvl2": "North Sea"
+    }
+  ]
